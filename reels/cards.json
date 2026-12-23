@@ -448,5 +448,155 @@
     "tag": "API SECURITY",
     "stat": "32%",
     "label": "OF FIRMS HAD AN API SECURITY INCIDENT LAST YEAR"
+  },
+  "91": {
+    "tag": "HOLIDAY FRAUD",
+    "stat": "£11M",
+    "label": "LOST TO HOLIDAY FRAUD IN A SINGLE YEAR"
+  },
+  "92": {
+    "tag": "BACKUPS",
+    "stat": "78%",
+    "label": "OF UK RANSOMWARE VICTIMS RECOVERED FROM BACKUPS"
+  },
+  "93": {
+    "tag": "PASSWORDS",
+    "stat": "97%",
+    "label": "OF IDENTITY ATTACKS GO AFTER PASSWORDS"
+  },
+  "94": {
+    "tag": "INVOICE FRAUD",
+    "stat": "68%",
+    "label": "OF INVOICE SCAM LOSSES CAME OUT OF BUSINESS ACCOUNTS"
+  },
+  "95": {
+    "tag": "MFA",
+    "stat": "99%",
+    "label": "OF IDENTITY ATTACKS CAN BE BLOCKED BY MFA"
+  },
+  "96": {
+    "tag": "PHISHING",
+    "stat": "13.4M",
+    "label": "SUSPICIOUS EMAILS REPORTED TO THE NCSC IN A YEAR"
+  },
+  "97": {
+    "tag": "AI BOTS",
+    "stat": "4.2%",
+    "label": "OF WEB PAGE REQUESTS CAME FROM AI BOTS"
+  },
+  "98": {
+    "tag": "TAX SCAMS",
+    "stat": "95,340",
+    "label": "SUSPECTED SCAMS REPORTED TO HMRC IN A YEAR"
+  },
+  "99": {
+    "tag": "TRAINING",
+    "stat": "19%",
+    "label": "OF UK BUSINESSES GAVE STAFF CYBER SECURITY TRAINING"
+  },
+  "100": {
+    "tag": "INVOICE FRAUD",
+    "stat": "£47K",
+    "label": "LOST IN THE AVERAGE INVOICE FRAUD CASE"
+  },
+  "101": {
+    "tag": "HEALTH DATA",
+    "stat": "79,404",
+    "label": "PEOPLE HAD DATA TAKEN FROM AN NHS SOFTWARE SUPPLIER"
+  },
+  "102": {
+    "tag": "RECOVERY",
+    "stat": "55%",
+    "label": "OF UK RANSOMWARE VICTIMS RECOVERED WITHIN A WEEK"
+  },
+  "103": {
+    "tag": "IMPERSONATION",
+    "stat": "£55.5M",
+    "label": "LOST TO FAKE POLICE AND BANK STAFF IN A YEAR"
+  },
+  "104": {
+    "tag": "PASSKEYS",
+    "stat": "77%",
+    "label": "OF UK CONSUMERS USE PASSKEYS ON SOME ACCOUNTS"
+  },
+  "105": {
+    "tag": "EMAIL SPOOFING",
+    "stat": "42%",
+    "label": "OF DOMAINS ACTUALLY BLOCK FAKE EMAIL IN THEIR NAME"
+  },
+  "106": {
+    "tag": "BUSINESS FRAUD",
+    "stat": "27%",
+    "label": "OF UK EMPLOYERS EXPERIENCED FRAUD IN A YEAR"
+  },
+  "107": {
+    "tag": "WEAK SPOTS",
+    "stat": "70%",
+    "label": "OF FLAWS GOT FIXED ONCE THE OWNER WAS TOLD"
+  },
+  "108": {
+    "tag": "RANSOMWARE",
+    "stat": "$2.5M",
+    "label": "MEDIAN RANSOM DEMAND TO UK VICTIMS"
+  },
+  "109": {
+    "tag": "PHISHING",
+    "stat": "30,000",
+    "label": "FAKE GOV.UK ATTACKS TAKEN DOWN"
+  },
+  "110": {
+    "tag": "AI AT WORK",
+    "stat": "31%",
+    "label": "OF UK BUSINESSES USE AI OR ARE CONSIDERING IT"
+  },
+  "111": {
+    "tag": "WEBSITES",
+    "stat": "935",
+    "label": "GIANT DDOS ATTACKS STOPPED IN SIX MONTHS"
+  },
+  "112": {
+    "tag": "TAX SCAMS",
+    "stat": "1,704",
+    "label": "SELF ASSESSMENT SCAMS REPORTED IN A YEAR"
+  },
+  "113": {
+    "tag": "DATA BREACHES",
+    "stat": "17,431",
+    "label": "DATA BREACHES REPORTED TO THE ICO IN A YEAR"
+  },
+  "114": {
+    "tag": "RANSOMWARE",
+    "stat": "42%",
+    "label": "OF UK RANSOMWARE ATTACKS INVOLVED HUMAN ERROR"
+  },
+  "115": {
+    "tag": "FAKE EMAILS",
+    "stat": "$3.05BN",
+    "label": "LOST TO FAKE BUSINESS EMAILS IN A YEAR"
+  },
+  "116": {
+    "tag": "MALWARE",
+    "stat": "81%",
+    "label": "OF UK BUSINESSES HAVE UP-TO-DATE MALWARE PROTECTION"
+  },
+  "117": {
+    "tag": "AI AT WORK",
+    "stat": "24%",
+    "label": "OF FIRMS USING OR CONSIDERING AI HAVE SECURITY PRACTICES"
+  },
+  "118": {
+    "tag": "CYBER ATTACKS",
+    "stat": "1,831",
+    "label": "CYBER ATTACKS REPORTED TO THE NCSC IN A YEAR"
+  },
+  "119": {
+    "tag": "PASSWORDS",
+    "stat": "74%",
+    "label": "OF UK BUSINESSES HAVE A PASSWORD POLICY"
+  },
+  "120": {
+    "tag": "BUSINESS FRAUD",
+    "stat": "3%",
+    "label": "OF UK FIRMS WERE DEFRAUDED AFTER A CYBER BREACH"
   }
 }
