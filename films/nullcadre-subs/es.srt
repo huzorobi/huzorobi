@@ -1,0 +1,256 @@
+1
+00:00:00,600 --> 00:00:04,793
+¿Qué podría ver alguien con una cuenta
+normal en tu sistema de reservas?
+
+2
+00:00:04,793 --> 00:00:08,721
+Este es NullCadre, nuestro propio programa
+de pruebas de seguridad, en acción.
+
+3
+00:00:09,071 --> 00:00:11,990
+En esta prueba encontró quince de quince
+
+4
+00:00:11,990 --> 00:00:15,307
+debilidades conocidas, sin una sola pista.
+
+5
+00:00:15,307 --> 00:00:20,547
+Estás viendo su página principal, donde
+se prepara y se inicia una prueba.
+
+6
+00:00:20,547 --> 00:00:23,864
+Esto es lo que ocurre después, paso a paso.
+
+7
+00:00:24,764 --> 00:00:27,261
+El objetivo es una copia
+de práctica de un programa
+
+8
+00:00:27,261 --> 00:00:29,758
+de reservas de código abierto,
+en nuestro propio ordenador.
+
+9
+00:00:29,758 --> 00:00:33,265
+Es una versión de prueba antigua,
+y quitamos una de sus correcciones
+
+10
+00:00:33,265 --> 00:00:37,038
+a propósito, para que las quince
+debilidades estén presentes a la vez.
+
+11
+00:00:37,388 --> 00:00:40,678
+NullCadre solo recibió la dirección
+y tres cuentas de prueba,
+
+12
+00:00:40,678 --> 00:00:42,096
+como en una prueba real.
+
+13
+00:00:42,996 --> 00:00:44,451
+El paso uno es el escaneo.
+
+14
+00:00:44,451 --> 00:00:47,619
+Esta imagen en movimiento es
+la propia prueba, acelerada.
+
+15
+00:00:47,619 --> 00:00:49,905
+El cuadrado del centro es el sitio.
+
+16
+00:00:49,905 --> 00:00:54,320
+Cada anillo azul es un paso del escaneo,
+y cada punto de color, un hallazgo.
+
+17
+00:00:54,320 --> 00:00:57,800
+El rojo es lo más grave, luego
+naranja, amarillo y gris.
+
+18
+00:00:58,150 --> 00:01:01,872
+El escaneo recorre las páginas y
+comprueba quién puede ver y cambiar qué.
+
+19
+00:01:01,872 --> 00:01:04,677
+Solo toca lo que el
+propietario ha autorizado.
+
+20
+00:01:04,677 --> 00:01:06,511
+Todo lo demás está bloqueado.
+
+21
+00:01:06,861 --> 00:01:10,294
+La línea de arriba muestra
+cuánto ha avanzado la prueba.
+
+22
+00:01:10,294 --> 00:01:13,062
+El texto verde de la izquierda
+es su registro en directo.
+
+23
+00:01:13,962 --> 00:01:16,116
+En el paso dos entra el cazador.
+
+24
+00:01:16,116 --> 00:01:19,885
+Es el núcleo brillante, una IA
+que piensa como un atacante.
+
+25
+00:01:19,885 --> 00:01:23,924
+¿Adónde lleva esta puerta abierta?
+¿Qué puedo alcanzar desde aquí?
+
+26
+00:01:24,274 --> 00:01:26,737
+Lee todo lo que ha encontrado el escaneo,
+
+27
+00:01:26,737 --> 00:01:30,022
+se marca objetivos y los prueba uno por uno.
+
+28
+00:01:30,022 --> 00:01:34,656
+El panel de la derecha muestra qué
+está probando y con qué resultado.
+
+29
+00:01:35,006 --> 00:01:37,631
+El modelo que lo mueve funciona
+en nuestra propia máquina.
+
+30
+00:01:37,631 --> 00:01:41,063
+La información de un cliente no se
+envía a ningún servicio de IA externo.
+
+31
+00:01:41,963 --> 00:01:43,303
+Paso tres: demostrarlo.
+
+32
+00:01:43,303 --> 00:01:47,474
+En esta ejecución, el escaneo pasó por alto
+una debilidad, y el cazador la encontró.
+
+33
+00:01:47,474 --> 00:01:51,198
+Cualquier cuenta normal podía cambiar
+los ajustes de todo el programa.
+
+34
+00:01:51,548 --> 00:01:54,491
+Ese mismo tipo de cuenta también
+podía leer datos de clientes,
+
+35
+00:01:54,491 --> 00:01:58,109
+cambiar reservas de otras personas
+y ver las fichas del personal.
+
+36
+00:01:58,459 --> 00:02:01,102
+El panel de la derecha muestra
+las pruebas que reunió.
+
+37
+00:02:02,002 --> 00:02:03,691
+El paso cuatro es la limpieza.
+
+38
+00:02:03,691 --> 00:02:07,376
+La prueba creó 1.278 registros.
+
+39
+00:02:07,376 --> 00:02:11,419
+NullCadre los borró todos y
+comprobó que ya no estaban.
+
+40
+00:02:11,769 --> 00:02:13,770
+Dejamos el sistema tal como lo encontramos.
+
+41
+00:02:14,670 --> 00:02:18,797
+Tras 4 horas y 52 minutos,
+la ejecución ha terminado.
+
+42
+00:02:19,147 --> 00:02:20,882
+Y aquí está la prueba.
+
+43
+00:02:20,882 --> 00:02:23,873
+Quince debilidades conocidas,
+quince encontradas.
+
+44
+00:02:23,873 --> 00:02:26,326
+El verde significa demostrado
+durante la ejecución.
+
+45
+00:02:26,326 --> 00:02:29,437
+Las tres amarillas se
+notificaron como sospechas
+
+46
+00:02:29,437 --> 00:02:31,830
+y después se confirmaron a mano.
+
+47
+00:02:32,730 --> 00:02:35,219
+Pero un informe terminado
+no es un trabajo terminado.
+
+48
+00:02:35,569 --> 00:02:39,048
+El paso cinco es una persona. Este
+es el informe que recibe un cliente.
+
+49
+00:02:39,048 --> 00:02:42,824
+Dice qué está mal, qué gravedad
+tiene y qué hacer primero.
+
+50
+00:02:42,824 --> 00:02:47,048
+Ningún cliente lo recibe hasta que una persona
+ha revisado los resultados y lo ha aprobado.
+
+51
+00:02:47,948 --> 00:02:50,509
+NullCadre lo encuentra.
+Nosotros lo verificamos.
+
+52
+00:02:50,509 --> 00:02:53,670
+Tú lo arreglas, antes de que otra
+persona lo encuentre primero.
+
+53
+00:02:54,998 --> 00:02:56,083
+HuzoSecurity.
+
+54
+00:02:56,448 --> 00:02:57,798
+Protegemos lo que es tuyo.
+
+55
+00:02:58,198 --> 00:03:01,257
+Empieza con una revisión
+gratuita en huzosecurity.com.

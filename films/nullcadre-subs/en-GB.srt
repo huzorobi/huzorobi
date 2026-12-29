@@ -1,0 +1,220 @@
+1
+00:00:00,600 --> 00:00:04,793
+What could somebody with an ordinary account see in your booking system?
+
+2
+00:00:04,793 --> 00:00:08,721
+This is NullCadre, our own security testing program, at work.
+
+3
+00:00:09,071 --> 00:00:11,990
+In this test it found fifteen out of fifteen
+
+4
+00:00:11,990 --> 00:00:15,307
+known weaknesses, without a single hint.
+
+5
+00:00:15,307 --> 00:00:20,547
+You are looking at its main page, where a test is set up and started.
+
+6
+00:00:20,547 --> 00:00:23,864
+Here is what happens next, step by step.
+
+7
+00:00:24,764 --> 00:00:27,261
+The target is a practice copy of an open source
+
+8
+00:00:27,261 --> 00:00:29,758
+booking program, on our own computer.
+
+9
+00:00:29,758 --> 00:00:33,265
+It is an older test version, and we took out one of its repairs
+
+10
+00:00:33,265 --> 00:00:37,038
+on purpose, so that all fifteen weaknesses are in it at once.
+
+11
+00:00:37,388 --> 00:00:40,678
+NullCadre got only the address and three test accounts,
+
+12
+00:00:40,678 --> 00:00:42,096
+as in a real test.
+
+13
+00:00:42,996 --> 00:00:44,451
+Step one is the scan.
+
+14
+00:00:44,451 --> 00:00:47,619
+This moving picture is the test itself, speeded up.
+
+15
+00:00:47,619 --> 00:00:49,905
+The square in the middle is the site.
+
+16
+00:00:49,905 --> 00:00:54,320
+Every blue ring is a step of the scan, and every coloured dot is a finding.
+
+17
+00:00:54,320 --> 00:00:57,800
+Red is the most serious, then orange, yellow and grey.
+
+18
+00:00:58,150 --> 00:01:01,872
+The scan maps the pages and tests who may see and change what.
+
+19
+00:01:01,872 --> 00:01:04,677
+It only touches what the owner has agreed to.
+
+20
+00:01:04,677 --> 00:01:06,511
+Everything else is blocked.
+
+21
+00:01:06,861 --> 00:01:10,294
+The line along the top shows how far the test has come.
+
+22
+00:01:10,294 --> 00:01:13,062
+The green text on the left is its live log.
+
+23
+00:01:13,962 --> 00:01:16,116
+In step two, the hunter joins.
+
+24
+00:01:16,116 --> 00:01:19,885
+He is the glowing core, an AI that thinks like an attacker.
+
+25
+00:01:19,885 --> 00:01:23,924
+What does this open door lead to? What can I reach from here?
+
+26
+00:01:24,274 --> 00:01:26,737
+He reads everything the scan has found,
+
+27
+00:01:26,737 --> 00:01:30,022
+sets himself goals, and tests them one by one.
+
+28
+00:01:30,022 --> 00:01:34,656
+The panel on the right shows what he is testing, and what came of it.
+
+29
+00:01:35,006 --> 00:01:37,631
+The model behind him runs on our own machine.
+
+30
+00:01:37,631 --> 00:01:41,063
+A client's information is not sent to an outside AI service.
+
+31
+00:01:41,963 --> 00:01:43,303
+Step three is proof.
+
+32
+00:01:43,303 --> 00:01:47,474
+In this run, the scan had missed one weakness, and the hunter found it.
+
+33
+00:01:47,474 --> 00:01:51,198
+Any ordinary account could change the settings of the whole program.
+
+34
+00:01:51,548 --> 00:01:54,491
+The same kind of account could also read customer details,
+
+35
+00:01:54,491 --> 00:01:58,109
+change other people's bookings, and see the records of the staff.
+
+36
+00:01:58,459 --> 00:02:01,102
+The panel on the right shows the evidence he collected.
+
+37
+00:02:02,002 --> 00:02:03,691
+Step four is the clean-up.
+
+38
+00:02:03,691 --> 00:02:07,376
+The test made 1,278 records.
+
+39
+00:02:07,376 --> 00:02:11,419
+NullCadre deleted every one of them, and checked that they were gone.
+
+40
+00:02:11,769 --> 00:02:13,770
+We leave a system the way we found it.
+
+41
+00:02:14,670 --> 00:02:18,797
+After 4 hours and 52 minutes, the run is complete.
+
+42
+00:02:19,147 --> 00:02:20,882
+And here is the proof.
+
+43
+00:02:20,882 --> 00:02:23,873
+Fifteen known weaknesses, fifteen found.
+
+44
+00:02:23,873 --> 00:02:26,326
+Green means proven during the run.
+
+45
+00:02:26,326 --> 00:02:29,437
+The three yellow ones were reported as suspected,
+
+46
+00:02:29,437 --> 00:02:31,830
+and confirmed by hand afterwards.
+
+47
+00:02:32,730 --> 00:02:35,219
+But a finished report is not a finished job.
+
+48
+00:02:35,569 --> 00:02:39,048
+Step five is a person. This is the report a client gets.
+
+49
+00:02:39,048 --> 00:02:42,824
+It says what is wrong, how serious it is, and what to do first.
+
+50
+00:02:42,824 --> 00:02:47,048
+No client gets it until a person has gone through the results and approved it.
+
+51
+00:02:47,948 --> 00:02:50,509
+NullCadre finds it. We verify it.
+
+52
+00:02:50,509 --> 00:02:53,670
+You fix it, before somebody else finds it first.
+
+53
+00:02:54,998 --> 00:02:56,083
+HuzoSecurity.
+
+54
+00:02:56,448 --> 00:02:57,798
+Protecting your assets.
+
+55
+00:02:58,198 --> 00:03:01,257
+Start with a free check at huzosecurity.com.
+

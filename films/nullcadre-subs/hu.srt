@@ -1,0 +1,247 @@
+1
+00:00:00,600 --> 00:00:04,793
+Mit láthat valaki egy átlagos fiókkal
+az Ön foglalási rendszerében?
+
+2
+00:00:04,793 --> 00:00:08,721
+Ez a NullCadre, a saját biztonsági
+tesztprogramunk, munka közben.
+
+3
+00:00:09,071 --> 00:00:11,990
+Ebben a tesztben tizenöt ismert gyengeségből
+
+4
+00:00:11,990 --> 00:00:15,307
+mind a tizenötöt megtalálta,
+egyetlen segítség nélkül.
+
+5
+00:00:15,307 --> 00:00:20,547
+Ez a főoldala, ahol a tesztet
+beállítjuk és elindítjuk.
+
+6
+00:00:20,547 --> 00:00:23,864
+Lássuk lépésről lépésre, mi történik ezután.
+
+7
+00:00:24,764 --> 00:00:27,261
+A célpont egy nyílt
+forráskódú foglalási program
+
+8
+00:00:27,261 --> 00:00:29,758
+gyakorló példánya a saját számítógépünkön.
+
+9
+00:00:29,758 --> 00:00:33,265
+Ez egy régebbi tesztverzió,
+és az egyik javítását
+
+10
+00:00:33,265 --> 00:00:37,038
+szándékosan kivettük, hogy mind a tizenöt
+gyengeség egyszerre benne legyen.
+
+11
+00:00:37,388 --> 00:00:40,678
+A NullCadre csak a címet és
+három tesztfiókot kapott,
+
+12
+00:00:40,678 --> 00:00:42,096
+ahogy egy valódi tesztnél.
+
+13
+00:00:42,996 --> 00:00:44,451
+Az első lépés a vizsgálat.
+
+14
+00:00:44,451 --> 00:00:47,619
+Ez a mozgó kép maga a teszt, felgyorsítva.
+
+15
+00:00:47,619 --> 00:00:49,905
+A középső négyzet a weboldal.
+
+16
+00:00:49,905 --> 00:00:54,320
+Minden kék gyűrű a vizsgálat egy
+lépése, minden színes pont egy találat.
+
+17
+00:00:54,320 --> 00:00:57,800
+A piros a legsúlyosabb, aztán a
+narancs, a sárga és a szürke.
+
+18
+00:00:58,150 --> 00:01:01,872
+A vizsgálat feltérképezi az oldalakat, és
+ellenőrzi, ki mit láthat és módosíthat.
+
+19
+00:01:01,872 --> 00:01:04,677
+Csak ahhoz nyúl, amibe a
+tulajdonos beleegyezett.
+
+20
+00:01:04,677 --> 00:01:06,511
+Minden más le van tiltva.
+
+21
+00:01:06,861 --> 00:01:10,294
+A felső vonal mutatja, hol tart a teszt.
+
+22
+00:01:10,294 --> 00:01:13,062
+A bal oldali zöld szöveg az élő napló.
+
+23
+00:01:13,962 --> 00:01:16,116
+A második lépésben csatlakozik a vadász.
+
+24
+00:01:16,116 --> 00:01:19,885
+Ő a világító mag, egy MI, amely
+úgy gondolkodik, mint egy támadó.
+
+25
+00:01:19,885 --> 00:01:23,924
+Hová vezet ez a nyitott
+ajtó? Mit érhetek el innen?
+
+26
+00:01:24,274 --> 00:01:26,737
+Mindent elolvas, amit a vizsgálat talált,
+
+27
+00:01:26,737 --> 00:01:30,022
+célokat tűz ki, és egyenként teszteli őket.
+
+28
+00:01:30,022 --> 00:01:34,656
+A jobb oldali panel mutatja, mit
+tesztel, és mi lett az eredmény.
+
+29
+00:01:35,006 --> 00:01:37,631
+A mögötte álló modell a saját gépünkön fut.
+
+30
+00:01:37,631 --> 00:01:41,063
+Az ügyfél adatait nem küldjük
+külső MI-szolgáltatásnak.
+
+31
+00:01:41,963 --> 00:01:43,303
+A harmadik lépés a bizonyítás.
+
+32
+00:01:43,303 --> 00:01:47,474
+Ebben a futásban a vizsgálat egy gyengeséget
+nem vett észre, a vadász viszont megtalálta.
+
+33
+00:01:47,474 --> 00:01:51,198
+Bármelyik átlagos fiók megváltoztathatta
+az egész program beállításait.
+
+34
+00:01:51,548 --> 00:01:54,491
+Egy ilyen fiók az ügyfelek
+adatait is elolvashatta,
+
+35
+00:01:54,491 --> 00:01:58,109
+módosíthatta mások foglalásait,
+és láthatta a személyzet adatait.
+
+36
+00:01:58,459 --> 00:02:01,102
+A jobb oldali panel mutatja az
+összegyűjtött bizonyítékokat.
+
+37
+00:02:02,002 --> 00:02:03,691
+A negyedik lépés a takarítás.
+
+38
+00:02:03,691 --> 00:02:07,376
+A teszt 1278 bejegyzést hozott létre.
+
+39
+00:02:07,376 --> 00:02:11,419
+A NullCadre mindegyiket törölte, és
+ellenőrizte, hogy tényleg eltűntek.
+
+40
+00:02:11,769 --> 00:02:13,770
+A rendszert úgy hagyjuk ott, ahogy találtuk.
+
+41
+00:02:14,670 --> 00:02:18,797
+4 óra 52 perc után a futás befejeződött.
+
+42
+00:02:19,147 --> 00:02:20,882
+És itt a bizonyíték.
+
+43
+00:02:20,882 --> 00:02:23,873
+Tizenöt ismert gyengeség, tizenöt találat.
+
+44
+00:02:23,873 --> 00:02:26,326
+A zöld azt jelenti: a
+futás közben bizonyítva.
+
+45
+00:02:26,326 --> 00:02:29,437
+A három sárgát gyanúsként jelentette,
+
+46
+00:02:29,437 --> 00:02:31,830
+és utána kézzel erősítettük meg.
+
+47
+00:02:32,730 --> 00:02:35,219
+De a kész jelentés még nem kész munka.
+
+48
+00:02:35,569 --> 00:02:39,048
+Az ötödik lépés egy ember. Ezt a
+jelentést kapja meg az ügyfél.
+
+49
+00:02:39,048 --> 00:02:42,824
+Leírja, mi a baj, mennyire
+súlyos, és mi az első teendő.
+
+50
+00:02:42,824 --> 00:02:47,048
+Egyetlen ügyfél sem kapja meg, amíg egy
+ember át nem nézte és jóvá nem hagyta.
+
+51
+00:02:47,948 --> 00:02:50,509
+A NullCadre megtalálja. Mi ellenőrizzük.
+
+52
+00:02:50,509 --> 00:02:53,670
+Ön kijavítja, mielőtt valaki
+más találná meg előbb.
+
+53
+00:02:54,998 --> 00:02:56,083
+HuzoSecurity.
+
+54
+00:02:56,448 --> 00:02:57,798
+Megvédjük az értékeit.
+
+55
+00:02:58,198 --> 00:03:01,257
+Kezdje egy ingyenes
+ellenőrzéssel: huzosecurity.com.

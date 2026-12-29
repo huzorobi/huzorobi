@@ -1,0 +1,255 @@
+1
+00:00:00,600 --> 00:00:04,793
+Que pourrait voir quelqu'un avec un compte
+ordinaire dans votre système de réservation ?
+
+2
+00:00:04,793 --> 00:00:08,721
+Voici NullCadre, notre propre programme
+de test de sécurité, au travail.
+
+3
+00:00:09,071 --> 00:00:11,990
+Dans ce test, il a trouvé quinze
+failles connues sur quinze,
+
+4
+00:00:11,990 --> 00:00:15,307
+sans le moindre indice.
+
+5
+00:00:15,307 --> 00:00:20,547
+Vous voyez sa page principale,
+où un test est préparé et lancé.
+
+6
+00:00:20,547 --> 00:00:23,864
+Voici la suite, étape par étape.
+
+7
+00:00:24,764 --> 00:00:27,261
+La cible est une copie
+d'entraînement d'un logiciel
+
+8
+00:00:27,261 --> 00:00:29,758
+de réservation open source,
+sur notre propre ordinateur.
+
+9
+00:00:29,758 --> 00:00:33,265
+C'est une ancienne version de
+test, et nous avons retiré exprès
+
+10
+00:00:33,265 --> 00:00:37,038
+une de ses corrections, pour que les
+quinze failles y soient en même temps.
+
+11
+00:00:37,388 --> 00:00:40,678
+NullCadre n'a reçu que l'adresse
+et trois comptes de test,
+
+12
+00:00:40,678 --> 00:00:42,096
+comme dans un vrai test.
+
+13
+00:00:42,996 --> 00:00:44,451
+La première étape est le scan.
+
+14
+00:00:44,451 --> 00:00:47,619
+Cette image animée est le
+test lui-même, en accéléré.
+
+15
+00:00:47,619 --> 00:00:49,905
+Le carré au centre est le site.
+
+16
+00:00:49,905 --> 00:00:54,320
+Chaque anneau bleu est une étape du scan,
+chaque point de couleur un résultat.
+
+17
+00:00:54,320 --> 00:00:57,800
+Le rouge est le plus grave, puis
+l'orange, le jaune et le gris.
+
+18
+00:00:58,150 --> 00:01:01,872
+Le scan recense les pages et teste
+qui peut voir et modifier quoi.
+
+19
+00:01:01,872 --> 00:01:04,677
+Il ne touche qu'à ce que
+le propriétaire a accepté.
+
+20
+00:01:04,677 --> 00:01:06,511
+Tout le reste est bloqué.
+
+21
+00:01:06,861 --> 00:01:10,294
+La ligne du haut montre où en est le test.
+
+22
+00:01:10,294 --> 00:01:13,062
+Le texte vert à gauche est
+son journal en direct.
+
+23
+00:01:13,962 --> 00:01:16,116
+À la deuxième étape, le
+chasseur entre en jeu.
+
+24
+00:01:16,116 --> 00:01:19,885
+C'est le noyau lumineux, une IA
+qui pense comme un attaquant.
+
+25
+00:01:19,885 --> 00:01:23,924
+Où mène cette porte ouverte ?
+Que puis-je atteindre d'ici ?
+
+26
+00:01:24,274 --> 00:01:26,737
+Il lit tout ce que le scan a trouvé,
+
+27
+00:01:26,737 --> 00:01:30,022
+se fixe des objectifs
+et les teste un par un.
+
+28
+00:01:30,022 --> 00:01:34,656
+Le panneau de droite montre ce
+qu'il teste et ce qu'il en ressort.
+
+29
+00:01:35,006 --> 00:01:37,631
+Le modèle qui l'anime tourne
+sur notre propre machine.
+
+30
+00:01:37,631 --> 00:01:41,063
+Les informations d'un client ne sont
+pas envoyées à un service d'IA externe.
+
+31
+00:01:41,963 --> 00:01:43,303
+Troisième étape : la preuve.
+
+32
+00:01:43,303 --> 00:01:47,474
+Dans ce test, le scan avait manqué une
+faille, et le chasseur l'a trouvée.
+
+33
+00:01:47,474 --> 00:01:51,198
+N'importe quel compte ordinaire pouvait
+modifier les réglages de tout le programme.
+
+34
+00:01:51,548 --> 00:01:54,491
+Ce même type de compte pouvait
+aussi lire les données des clients,
+
+35
+00:01:54,491 --> 00:01:58,109
+modifier les réservations d'autres
+personnes et voir les fiches du personnel.
+
+36
+00:01:58,459 --> 00:02:01,102
+Le panneau de droite montre
+les preuves qu'il a réunies.
+
+37
+00:02:02,002 --> 00:02:03,691
+La quatrième étape est le nettoyage.
+
+38
+00:02:03,691 --> 00:02:07,376
+Le test a créé 1 278 enregistrements.
+
+39
+00:02:07,376 --> 00:02:11,419
+NullCadre les a tous supprimés et
+a vérifié qu'ils avaient disparu.
+
+40
+00:02:11,769 --> 00:02:13,770
+Nous laissons le système tel qu'il était.
+
+41
+00:02:14,670 --> 00:02:18,797
+Après 4 heures et 52 minutes,
+le test est terminé.
+
+42
+00:02:19,147 --> 00:02:20,882
+Et voici la preuve.
+
+43
+00:02:20,882 --> 00:02:23,873
+Quinze failles connues, quinze trouvées.
+
+44
+00:02:23,873 --> 00:02:26,326
+Le vert signifie : prouvé pendant le test.
+
+45
+00:02:26,326 --> 00:02:29,437
+Les trois jaunes ont été
+signalées comme suspectes,
+
+46
+00:02:29,437 --> 00:02:31,830
+puis confirmées à la main.
+
+47
+00:02:32,730 --> 00:02:35,219
+Mais un rapport terminé n'est
+pas un travail terminé.
+
+48
+00:02:35,569 --> 00:02:39,048
+La cinquième étape est une personne.
+Voici le rapport que reçoit un client.
+
+49
+00:02:39,048 --> 00:02:42,824
+Il dit ce qui ne va pas, à quel point
+c'est grave et quoi faire en premier.
+
+50
+00:02:42,824 --> 00:02:47,048
+Aucun client ne le reçoit avant qu'une
+personne ait examiné et validé les résultats.
+
+51
+00:02:47,948 --> 00:02:50,509
+NullCadre trouve. Nous vérifions.
+
+52
+00:02:50,509 --> 00:02:53,670
+Vous corrigez, avant que quelqu'un
+d'autre ne trouve la faille en premier.
+
+53
+00:02:54,998 --> 00:02:56,083
+HuzoSecurity.
+
+54
+00:02:56,448 --> 00:02:57,798
+Nous protégeons vos biens.
+
+55
+00:02:58,198 --> 00:03:01,257
+Commencez par un contrôle
+gratuit sur huzosecurity.com.

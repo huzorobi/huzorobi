@@ -1,0 +1,253 @@
+1
+00:00:00,600 --> 00:00:04,793
+Was könnte jemand mit einem ganz normalen
+Konto in Ihrem Buchungssystem sehen?
+
+2
+00:00:04,793 --> 00:00:08,721
+Das ist NullCadre, unser eigenes Programm
+für Sicherheitstests, bei der Arbeit.
+
+3
+00:00:09,071 --> 00:00:11,990
+In diesem Test fand es fünfzehn von fünfzehn
+
+4
+00:00:11,990 --> 00:00:15,307
+bekannten Schwachstellen,
+ohne einen einzigen Hinweis.
+
+5
+00:00:15,307 --> 00:00:20,547
+Sie sehen die Hauptseite, auf der ein
+Test eingerichtet und gestartet wird.
+
+6
+00:00:20,547 --> 00:00:23,864
+So geht es weiter, Schritt für Schritt.
+
+7
+00:00:24,764 --> 00:00:27,261
+Das Ziel ist eine Übungskopie
+eines quelloffenen
+
+8
+00:00:27,261 --> 00:00:29,758
+Buchungsprogramms auf
+unserem eigenen Computer.
+
+9
+00:00:29,758 --> 00:00:33,265
+Es ist eine ältere Testversion,
+und wir haben eine der Korrekturen
+
+10
+00:00:33,265 --> 00:00:37,038
+absichtlich entfernt, damit alle fünfzehn
+Schwachstellen gleichzeitig vorhanden sind.
+
+11
+00:00:37,388 --> 00:00:40,678
+NullCadre bekam nur die
+Adresse und drei Testkonten,
+
+12
+00:00:40,678 --> 00:00:42,096
+wie in einem echten Test.
+
+13
+00:00:42,996 --> 00:00:44,451
+Schritt eins ist der Scan.
+
+14
+00:00:44,451 --> 00:00:47,619
+Dieses bewegte Bild ist der
+Test selbst, im Zeitraffer.
+
+15
+00:00:47,619 --> 00:00:49,905
+Das Quadrat in der Mitte ist die Website.
+
+16
+00:00:49,905 --> 00:00:54,320
+Jeder blaue Ring ist ein Schritt des
+Scans, jeder farbige Punkt ein Befund.
+
+17
+00:00:54,320 --> 00:00:57,800
+Rot ist am schwersten, dann
+Orange, Gelb und Grau.
+
+18
+00:00:58,150 --> 00:01:01,872
+Der Scan erfasst die Seiten und
+prüft, wer was sehen und ändern darf.
+
+19
+00:01:01,872 --> 00:01:04,677
+Er berührt nur, was der
+Eigentümer erlaubt hat.
+
+20
+00:01:04,677 --> 00:01:06,511
+Alles andere ist gesperrt.
+
+21
+00:01:06,861 --> 00:01:10,294
+Die Linie oben zeigt, wie weit der Test ist.
+
+22
+00:01:10,294 --> 00:01:13,062
+Der grüne Text links ist das Live-Protokoll.
+
+23
+00:01:13,962 --> 00:01:16,116
+In Schritt zwei kommt der Hunter dazu.
+
+24
+00:01:16,116 --> 00:01:19,885
+Er ist der leuchtende Kern, eine
+KI, die wie ein Angreifer denkt.
+
+25
+00:01:19,885 --> 00:01:23,924
+Wohin führt diese offene Tür? Was
+kann ich von hier aus erreichen?
+
+26
+00:01:24,274 --> 00:01:26,737
+Er liest alles, was der Scan gefunden hat,
+
+27
+00:01:26,737 --> 00:01:30,022
+setzt sich Ziele und prüft
+sie eines nach dem anderen.
+
+28
+00:01:30,022 --> 00:01:34,656
+Das Feld rechts zeigt, was er gerade
+prüft und was dabei herauskam.
+
+29
+00:01:35,006 --> 00:01:37,631
+Das Modell dahinter läuft
+auf unserem eigenen Rechner.
+
+30
+00:01:37,631 --> 00:01:41,063
+Kundendaten werden an keinen
+externen KI-Dienst gesendet.
+
+31
+00:01:41,963 --> 00:01:43,303
+Schritt drei ist der Beweis.
+
+32
+00:01:43,303 --> 00:01:47,474
+In diesem Durchlauf hatte der Scan eine
+Schwachstelle übersehen, und der Hunter fand sie.
+
+33
+00:01:47,474 --> 00:01:51,198
+Jedes normale Konto konnte die
+Einstellungen des ganzen Programms ändern.
+
+34
+00:01:51,548 --> 00:01:54,491
+Ein solches Konto konnte
+auch Kundendaten lesen,
+
+35
+00:01:54,491 --> 00:01:58,109
+Buchungen anderer Personen ändern
+und die Daten der Mitarbeiter sehen.
+
+36
+00:01:58,459 --> 00:02:01,102
+Das Feld rechts zeigt die
+Beweise, die er gesammelt hat.
+
+37
+00:02:02,002 --> 00:02:03,691
+Schritt vier ist das Aufräumen.
+
+38
+00:02:03,691 --> 00:02:07,376
+Der Test hat 1.278 Datensätze angelegt.
+
+39
+00:02:07,376 --> 00:02:11,419
+NullCadre hat jeden einzelnen gelöscht
+und geprüft, dass sie weg sind.
+
+40
+00:02:11,769 --> 00:02:13,770
+Wir hinterlassen das System, wie es war.
+
+41
+00:02:14,670 --> 00:02:18,797
+Nach 4 Stunden und 52 Minuten
+ist der Durchlauf abgeschlossen.
+
+42
+00:02:19,147 --> 00:02:20,882
+Und hier ist der Beweis.
+
+43
+00:02:20,882 --> 00:02:23,873
+Fünfzehn bekannte Schwachstellen,
+fünfzehn gefunden.
+
+44
+00:02:23,873 --> 00:02:26,326
+Grün heißt: während des Durchlaufs bewiesen.
+
+45
+00:02:26,326 --> 00:02:29,437
+Die drei gelben wurden als Verdacht gemeldet
+
+46
+00:02:29,437 --> 00:02:31,830
+und danach von Hand bestätigt.
+
+47
+00:02:32,730 --> 00:02:35,219
+Aber ein fertiger Bericht ist
+noch keine fertige Arbeit.
+
+48
+00:02:35,569 --> 00:02:39,048
+Schritt fünf ist ein Mensch. Das ist
+der Bericht, den ein Kunde bekommt.
+
+49
+00:02:39,048 --> 00:02:42,824
+Er sagt, was nicht stimmt, wie ernst
+es ist und was zuerst zu tun ist.
+
+50
+00:02:42,824 --> 00:02:47,048
+Kein Kunde bekommt ihn, bevor ein Mensch die
+Ergebnisse durchgesehen und freigegeben hat.
+
+51
+00:02:47,948 --> 00:02:50,509
+NullCadre findet es. Wir prüfen es.
+
+52
+00:02:50,509 --> 00:02:53,670
+Sie beheben es, bevor jemand
+anderes es zuerst findet.
+
+53
+00:02:54,998 --> 00:02:56,083
+HuzoSecurity.
+
+54
+00:02:56,448 --> 00:02:57,798
+Wir schützen Ihre Werte.
+
+55
+00:02:58,198 --> 00:03:01,257
+Beginnen Sie mit einem kostenlosen
+Check auf huzosecurity.com.
